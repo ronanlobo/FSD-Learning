@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronan Lobo | Software Engineer &amp; AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Ronan Lobo, a software engineer and AI/ML engineer building full-stack apps, LLM tools, MLOps pipelines and blockchain apps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <nav class="navbar navbar-expand-md navbar-dark position-absolute top-0 w-100">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#top">Ronan Lobo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="nav">
+          <ul class="navbar-nav gap-md-3">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="cloud cloud-1" aria-hidden="true"></div>
+    <div class="cloud cloud-2" aria-hidden="true"></div>
+
+    <div class="container text-center hero-text" id="top">
+      <h1 class="display-1">I'm Ronan.</h1>
+      <p class="hero-sub">a software &amp; AI/ML engineer.</p>
+    </div>
+
+    <div class="mountains" aria-hidden="true">
+      <div class="mountain m-back"></div>
+      <div class="mountain m-front"></div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-md-5 text-center">
+          <!-- Replace with: <img src="ronan.jpg" alt="Ronan Lobo" class="profile-img"> -->
+          <div class="profile-img" role="img" aria-label="Profile photo placeholder">RL</div>
+        </div>
+        <div class="col-md-7">
+          <h2>Hello.</h2>
+          <p class="lead">I'm a final-year B.Tech student in Computer Science (AI &amp; ML) at Dayananda Sagar University, Bangalore, with a CGPA of 8.92.</p>
+          <p>I like building software end to end: full-stack web apps, APIs and smart contracts on one side, LLM tools and MLOps pipelines on the other. My work on energy-efficient LLM routing is published on IEEE Xplore.</p>
+          <a href="Ronan_Lobo_Resume.pdf" class="btn btn-brand" download>Download resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="text-center mb-5">Experience</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-5">
+          <div class="exp-card h-100">
+            <p class="when">August 2026 – October 2026</p>
+            <h3>Engineering Intern</h3>
+            <p class="where">Puravankara</p>
+            <ul>
+              <li>Built Parcel.io, a proof-of-concept platform for fractional real estate ownership, trading and rent payouts.</li>
+              <li>Developed Solidity smart contracts and an ethers.js/MetaMask frontend, deployed on Ethereum Sepolia.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="exp-card h-100">
+            <p class="when">July 2025 – August 2025</p>
+            <h3>AI &amp; ML Intern</h3>
+            <p class="where">Robocraze (Unit of TIF Labs Pvt. Ltd.)</p>
+            <ul>
+              <li>Built AI-powered automation and data extraction workflows in n8n, including URL and product metadata collection.</li>
+              <li>Contributed to a CrewAI agent system that generates proposals using prompt engineering.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="text-center mb-5">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article class="project h-100">
+            <h3>PRSentinel</h3>
+            <p class="project-sub">AI test generation for code changes</p>
+            <p>An agentic pipeline that finds changed functions with AST diffing, generates LLM tests, runs them on old and new code, and labels failures as real bug, bad test or flaky. A rule-based classifier scored 9/9 on labeled cases versus 7/9 for an LLM, across a 916-test suite.</p>
+            <p class="tags"><span>Python</span><span>Pytest</span><span>Groq</span><span>Gemini</span><span>GitHub Actions</span></p>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="project h-100">
+            <h3>Cold Chain Breach Prediction</h3>
+            <p class="project-sub">End-to-end MLOps pipeline</p>
+            <p>Predicts cold-chain temperature breaches from simulated IoT data. A tuned LightGBM model reached 0.95 accuracy and 0.96 ROC-AUC, with data versioning, experiment tracking, orchestration and CI/CD automated.</p>
+            <p class="tags"><span>LightGBM</span><span>Optuna</span><span>MLflow</span><span>DVC</span><span>Prefect</span><span>FastAPI</span><span>Docker</span></p>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="project h-100">
+            <h3>XRoute</h3>
+            <p class="project-sub">Explainable LLM routing</p>
+            <p>A hybrid prompt-complexity router that combines a fine-tuned DistilBERT with rule-based scoring, reaching 91.8% routing accuracy across three model tiers. It explains each routing choice in plain language, with a Streamlit demo.</p>
+            <p class="tags"><span>Python</span><span>DistilBERT</span><span>Hugging Face</span><span>Streamlit</span></p>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="project h-100">
+            <h3>Image to Spotify</h3>
+            <p class="project-sub">Music that matches a picture's mood</p>
+            <p>A web app that analyzes the mood of an image with AI and recommends matching Spotify music. It includes Spotify OAuth login and a UI that adapts to the image.</p>
+            <p class="tags"><span>Node.js</span><span>Express</span><span>Google Cloud Vision</span><span>OpenAI</span><span>Spotify API</span></p>
+          </article>
+        </div>
+      </div>
+
+      <div class="publication mt-5">
+        <h3>Publication</h3>
+        <p><strong>Smart Meta-controller: Energy Efficient Dynamic Routing for LLM Inference</strong>, IEEE-CSITSS 2025. An adaptive routing framework that improves efficiency in LLM inference systems, published on IEEE Xplore. Co-authors: Jeffrey Mariaraj, Maurya PG.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="text-center mb-5">My Skills</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>Languages</h3><p>Java, Python, C, SQL, HTML, CSS, JavaScript, Solidity</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>Web &amp; Databases</h3><p>React.js, Node.js, Express.js, REST APIs, MySQL, MongoDB, PostgreSQL (Supabase)</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>Software Engineering</h3><p>Data structures and algorithms, OOP, DBMS, OS, FSD, Git, GitHub, Docker, FastAPI, Pytest, CI/CD with GitHub Actions</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>AI / ML</h3><p>Scikit-learn, Pandas, NumPy, TensorFlow, PyTorch, computer vision, MLOps (MLflow, DVC, Prefect)</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>GenAI &amp; LLMs</h3><p>OpenAI, Gemini and Groq APIs, prompt engineering, Hugging Face, CrewAI agents, n8n</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-box h-100"><h3>Blockchain &amp; Learning</h3><p>Solidity, Ethers.js, Ethereum Sepolia. Deep Learning Specialization (Coursera)</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact text-center" id="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p class="lead mx-auto">Have a project, internship or research idea? Send me a message and let's talk.</p>
+      <a href="mailto:ronanlobo2004@gmail.com" class="btn btn-brand btn-lg">Contact me</a>
+      <p class="mt-4 mb-0">+91 9591764916 &middot; Bangalore, India</p>
+      <div class="socials mt-4">
+        <a href="https://linkedin.com/in/ronanlobo" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/ronanlobo" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:ronanlobo2004@gmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4">
+    <small>&copy; 2026 Ronan Lobo</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
